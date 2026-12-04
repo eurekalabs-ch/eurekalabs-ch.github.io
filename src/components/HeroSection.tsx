@@ -13,7 +13,7 @@ const HeroSection = () => {
           <div className="space-y-8">
             <h1 className="text-4xl md:text-6xl font-bold leading-tight">
               <span className="block">Building a</span>
-              <span className="block text-eureka-blue">
+              <span className="block text-eureka-teal">
                 Scientific Discovery
               </span>
               <span className="block">Engine</span>

@@ -26,7 +26,7 @@ const HowItWorksSection = () => {
   ];
 
   return (
-    <section className="py-24 bg-sky-50" id="how-it-works">
+    <section className="py-24 bg-eureka-teal/5" id="how-it-works">
       <div className="container px-4 md:px-6">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-bold mb-4">How a campaign runs</h2>
@@ -45,7 +45,7 @@ const HowItWorksSection = () => {
 
               {index < steps.length - 1 && (
                 <div className="hidden lg:block absolute top-1/2 -right-4 transform -translate-y-1/2">
-                  <ArrowRight className="text-eureka-blue w-6 h-6" />
+                  <ArrowRight className="text-eureka-teal w-6 h-6" />
                 </div>
               )}
             </div>

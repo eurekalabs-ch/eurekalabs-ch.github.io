@@ -50,7 +50,7 @@ const Posts = () => {
                   <CardTitle className="text-2xl">
                     <Link
                       to={`/posts/${post.slug}`}
-                      className="hover:text-eureka-blue transition-colors"
+                      className="hover:text-eureka-teal transition-colors"
                     >
                       {post.title}
                     </Link>

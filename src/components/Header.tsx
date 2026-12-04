@@ -29,7 +29,7 @@ const Header = () => {
             <Link
               key={item.to}
               to={item.to}
-              className="text-sm font-medium hover:text-eureka-blue transition-colors"
+              className="text-sm font-medium hover:text-eureka-teal transition-colors"
             >
               {item.label}
             </Link>
@@ -66,7 +66,7 @@ const Header = () => {
               <Link
                 key={item.to}
                 to={item.to}
-                className="text-base font-medium py-1 hover:text-eureka-blue transition-colors"
+                className="text-base font-medium py-1 hover:text-eureka-teal transition-colors"
                 onClick={() => setOpen(false)}
               >
                 {item.label}
