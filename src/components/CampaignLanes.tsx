@@ -27,12 +27,12 @@ const CampaignLanes = () => {
           return (
             <li
               key={campaign.domain}
-              className="border-l-2 border-eureka-purple/30 pl-4"
+              className="border-l-2 border-eureka-teal/30 pl-4"
             >
               {campaign.href ? (
                 <Link
                   to={campaign.href}
-                  className="block hover:border-eureka-purple transition-colors"
+                  className="block hover:border-eureka-teal transition-colors"
                 >
                   {body}
                 </Link>

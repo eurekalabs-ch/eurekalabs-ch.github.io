@@ -37,7 +37,7 @@ const Header = () => {
         </nav>
 
         <div className="flex items-center gap-2">
-          <Button asChild className="hidden sm:inline-flex bg-eureka-blue hover:bg-eureka-blue/90">
+          <Button asChild className="hidden sm:inline-flex bg-eureka-navy hover:bg-eureka-navy/90">
             {site.productUrl ? (
               <a href={site.productUrl} target="_blank" rel="noopener noreferrer">
                 Try Research Pilot

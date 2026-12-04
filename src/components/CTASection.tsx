@@ -5,13 +5,13 @@ import { site } from "@/lib/site";
 
 const CTASection = () => {
   return (
-    <section className="py-24 bg-gradient-to-r from-eureka-blue to-eureka-purple">
+    <section className="py-24 bg-gradient-to-r from-eureka-navy to-eureka-blue">
       <div className="container px-4 md:px-6">
         <div className="text-center text-white">
           <h2 className="text-3xl md:text-4xl font-bold mb-8 max-w-3xl mx-auto leading-tight">
             Partner with us to discover your next generation of peptide and protein therapeutics.
           </h2>
-          <Button asChild size="lg" className="bg-white text-eureka-blue hover:bg-gray-100">
+          <Button asChild size="lg" className="bg-white text-eureka-navy hover:bg-gray-100">
             {site.productUrl ? (
               <a href={site.productUrl} target="_blank" rel="noopener noreferrer">
                 Try Research Pilot
