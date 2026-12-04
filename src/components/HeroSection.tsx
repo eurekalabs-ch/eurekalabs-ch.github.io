@@ -7,13 +7,13 @@ import CampaignLanes from "@/components/CampaignLanes";
 
 const HeroSection = () => {
   return (
-    <section className="min-h-screen flex items-center bg-gradient-to-br from-sky-50 via-white to-teal-50">
+    <section className="min-h-screen flex items-center">
       <div className="container px-4 md:px-6">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <div className="space-y-8">
             <h1 className="text-4xl md:text-6xl font-bold leading-tight">
               <span className="block">Building a</span>
-              <span className="block text-transparent bg-clip-text bg-gradient-to-r from-eureka-navy to-eureka-teal">
+              <span className="block text-eureka-blue">
                 Scientific Discovery
               </span>
               <span className="block">Engine</span>

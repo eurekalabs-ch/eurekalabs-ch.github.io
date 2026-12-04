@@ -5,7 +5,7 @@ import { site } from "@/lib/site";
 
 const CTASection = () => {
   return (
-    <section className="py-24 bg-gradient-to-r from-eureka-navy to-eureka-blue">
+    <section className="py-24 bg-eureka-navy">
       <div className="container px-4 md:px-6">
         <div className="text-center text-white">
           <h2 className="text-3xl md:text-4xl font-bold mb-8 max-w-3xl mx-auto leading-tight">
