@@ -18,7 +18,7 @@ const CampaignLanes = () => {
             <>
               <div className="font-medium text-gray-900">{campaign.domain}</div>
               <div className="text-sm text-muted-foreground">{campaign.proves}</div>
-              <div className="mt-1 inline-block text-xs font-medium text-eureka-blue bg-eureka-blue/10 rounded-full px-2 py-0.5">
+              <div className="mt-1 inline-block text-xs font-medium text-eureka-navy bg-eureka-teal/10 rounded-full px-2 py-0.5">
                 {campaign.validation}
               </div>
             </>
@@ -27,12 +27,12 @@ const CampaignLanes = () => {
           return (
             <li
               key={campaign.domain}
-              className="border-l-2 border-eureka-purple/30 pl-4"
+              className="border-l-2 border-eureka-teal/30 pl-4"
             >
               {campaign.href ? (
                 <Link
                   to={campaign.href}
-                  className="block hover:border-eureka-purple transition-colors"
+                  className="block hover:border-eureka-teal transition-colors"
                 >
                   {body}
                 </Link>

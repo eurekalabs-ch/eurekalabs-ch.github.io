@@ -18,7 +18,7 @@ const Careers = () => {
 
           {site.contactEmail && (
             <div className="mt-10">
-              <Button asChild size="lg" className="bg-eureka-blue hover:bg-eureka-blue/90">
+              <Button asChild size="lg" className="bg-eureka-navy hover:bg-eureka-navy/90">
                 <a href={`mailto:${site.contactEmail}`}>
                   Get in touch
                   <ArrowRight className="ml-2 h-4 w-4" />

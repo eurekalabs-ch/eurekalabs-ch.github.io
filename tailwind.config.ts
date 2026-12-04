@@ -63,9 +63,8 @@ export default {
 					border: 'hsl(var(--sidebar-border))',
 					ring: 'hsl(var(--sidebar-ring))'
 				},
-				'eureka-blue': '#2563eb',
-				'eureka-purple': '#7c3aed',
-				'eureka-cyan': '#06b6d4'
+				'eureka-navy': '#02265a',
+				'eureka-teal': '#02baba'
 			},
 			borderRadius: {
 				lg: 'var(--radius)',
