@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import { site } from "@/lib/site";
+import logo from "@/assets/logo.png";
 
 const socialLabels: Record<string, string> = {
   linkedin: "LinkedIn",
@@ -16,7 +17,7 @@ const Footer = () => {
       <div className="container px-4 md:px-6">
         <div className={`grid grid-cols-1 gap-8 ${hasContact ? "md:grid-cols-3" : "md:grid-cols-2"}`}>
           <div className="space-y-4">
-            <div className="text-2xl font-bold text-eureka-blue">EurekaLabs</div>
+            <img src={logo} alt="EurekaLabs" className="h-14 w-auto rounded-md bg-white p-2" />
             <p className="text-gray-400">
               Building a Scientific Discovery Engine.
             </p>
